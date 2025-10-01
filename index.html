@@ -1,0 +1,59 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicios JS & Kanban</title>
+    <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+    <h1>Ejercicios con JavaScript</h1>
+
+    <section id="ejercicio-regex">
+        <h2>Ejercicio 1: Validaciones</h2>
+        <div>
+        <label for="telefono">Número de teléfono:</label>
+        <input type="text" id="telefono" placeholder="ej: +573101234567" />
+        </div>
+        <div>
+        <label for="url">URL:</label>
+        <input type="text" id="url" placeholder="https://ejemplo.com" />
+        </div>
+        <div>
+        <label for="password">Contraseña segura:</label>
+        <input type="password" id="password" placeholder="mínimo 8 caracteres,1M,1m" />
+        </div>
+        <button id="validar-btn">Validar</button>
+        <div id="resultados-regex"></div>
+    </section>
+
+<section id="ejercicio-contador">
+    <h2>Ejercicio 2: Contador de días </h2>
+    <p>El cumpleaños de mi Lulu es el 12 de abril.</p>
+    <button id="btn-calcular">Calcular</button>
+    <div id="contador-dias"></div>
+</section>
+    <section id="ejercicio-kanban">
+        <h2>Ejercicio 3: Tablero Kanban </h2>
+        <div class="kanban-board">
+        <div class="kanban-column" data-status="pendiente">
+            <h3>Pendiente</h3>
+        </div>
+        <div class="kanban-column" data-status="en-progreso">
+            <h3>En Progreso</h3>
+        </div>
+        <div class="kanban-column" data-status="completado">
+            <h3>Completado</h3>
+        </div>
+        </div>
+        <div class="kanban-add">
+        <input type="text" id="nueva-tarea" placeholder="Nueva tarea..." />
+        <button id="agregar-tarea">Agregar</button>
+        </div>
+    </section>
+
+    <script src="validaciones.js"></script>
+    <script src="fecha.js"></script>
+    <script src="kamban.js"></script>
+    </body>
+    </html>
